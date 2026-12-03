@@ -1,0 +1,240 @@
+{
+  "date": "2026-12-03",
+  "publishedAt": "2026-12-03T07:25:07-03:00",
+  "overview": {
+    "title": "Huang perde apoio dentro da Nvidia, Sanders pede pausa na IA e Ormuz segue travado",
+    "body": "O dia em Washington girou em torno da inteligência artificial. O senador Bernie Sanders declarou a IA uma emergência nacional e prometeu trabalhar por uma lei que pause os modelos avançados e proíba a superinteligência. Na Câmara, o deputado Brian Mast disse que o diretor jurídico da Nvidia contradisse o presidente da empresa, Jensen Huang, que fala em público ao Senado nesta quinta.\n\nDo lado das empresas, a OpenAI levou o agente Dots ao plano de 20 dólares do ChatGPT, e a Amazon e a Anthropic anunciaram o Claude dentro de data centers de clientes. No Oriente Médio, o Estreito de Ormuz segue tensionado, com Trump dizendo que não busca acordo com o Irã. Na Ucrânia, ataques russos mataram ao menos 24 pessoas em 14 regiões.\n\nNo Brasil, a Câmara pode votar nesta semana o PL dos mercados digitais, agora com critérios mais rígidos para enquadrar as big techs, e o Amapá teve todos os 16 municípios em emergência por fogo e seca. No Arcanum, a coluna revisita a ideia antiga da singularidade, a teoria do Haarp e do clima, a leitura profética sobre a Síria e as listas de Nostradamus.",
+    "highlights": [
+      "Sanders declara a IA emergência nacional e propõe pausa",
+      "Diretor jurídico da Nvidia contradiz Huang, diz deputado",
+      "OpenAI leva o agente Dots ao ChatGPT Plus",
+      "Ormuz segue tensionado; Trump descarta acordo com o Irã",
+      "Câmara pode votar PL dos mercados digitais com critérios mais rígidos"
+    ]
+  },
+  "articles": [
+    {
+      "slug": "openai-leva-agente-dots-ao-chatgpt-plus",
+      "category": "ia",
+      "badge": "FATO",
+      "title": "OpenAI leva o agente Dots ao ChatGPT Plus e derruba o preço de entrada",
+      "dek": "O assistente que antes custava a partir de 100 dólares por mês chega ao plano de 20 dólares, inclusive na Europa e no Reino Unido.",
+      "image": "s_073df83ef782",
+      "body": "A OpenAI anunciou na quarta-feira que o Dots, seu agente de inteligência artificial lançado em setembro, passa a estar disponível para assinantes do ChatGPT Plus. Segundo o TechCrunch, a oferta vale também para usuários do Espaço Econômico Europeu, do Reino Unido e da Suíça. O Verge destaca o ângulo do preço: o agente nasceu nos planos Pro, que começam em 100 dólares mensais, além das edições Business Premium e Enterprise, e agora desce para a faixa de 20 dólares por mês.\n\nO que é o Dots? De acordo com o TechCrunch, trata-se de um assistente com seu próprio computador virtual, capaz de buscar informações e executar tarefas. Ele aproveita o contexto das conversas anteriores no ChatGPT e no Codex para lembrar preferências, e pode usar mais de 10 mil plug-ins, entre eles Slack, Google Drive, Gmail, OpenTable, Figma, Atlassian e Instacart. Os exemplos citados vão de reservar uma mesa e fazer compras de mercado a redigir e-mails e monitorar páginas para avisar sobre mudanças de horário ou queda de preço.\n\nA própria OpenAI, em seu comunicado, descreve os Dots como assistentes proativos, que assumem responsabilidades contínuas. Entre os usos sugeridos pela empresa estão acompanhar contas recorrentes e avisar sobre aumentos inesperados, comparar o preço de um produto já comprado com ofertas posteriores e iniciar um pedido de reembolso depois da aprovação do usuário, procurar apartamentos dentro de um orçamento e lembrar compromissos assumidos em e-mail, Slack ou Teams. A empresa afirma que os Dots já estão disponíveis globalmente nos planos Plus, Pro, Business Standard e Business Premium, e vêm ativados por padrão no ChatGPT Enterprise.\n\nHá novidades de recursos. Segundo o TechCrunch, o usuário ganha uma tela de atividade para acompanhar as tarefas em andamento e interrompê-las. O agente pode acessar senhas guardadas em gerenciadores como o 1Password para entrar em sites em nome do usuário, e assinantes do Plus nos Estados Unidos podem liberar a carteira do ChatGPT para que o Dots faça compras. Em breve, cada Dot terá endereço de e-mail próprio, para administrar agendas em uma conversa, ler mensagens encaminhadas e até entrar em reuniões e responder a perguntas durante a chamada, em vez de apenas resumir depois. O recurso de mandar mensagens de texto ao agente segue restrito a alguns assinantes Pro nos Estados Unidos, no Canadá e no México.\n\nO pano de fundo é a escala. O TechCrunch informa que o ChatGPT tem 1,2 bilhão de usuários ativos por semana e mais de 100 milhões de assinantes pagantes. Levar o agente ao plano mais popular coloca a ferramenta na frente de um público muito maior, e a disputa com assistentes concorrentes, como o Muse, da Meta, ganha novo capítulo.\n\n**O que observar:** a combinação de acesso a senhas, carteira digital e e-mail dá ao agente um poder que exige confiança. Vale acompanhar como a OpenAI trata limites de gasto, pedidos de confirmação e o que acontece quando o Dot erra uma compra. Por enquanto, as fontes descrevem as possibilidades, não os resultados em uso cotidiano.",
+      "sources": [
+        "s_073df83ef782",
+        "s_472e764eb88a",
+        "s_0497202c14d6"
+      ]
+    },
+    {
+      "slug": "sanders-declara-ia-emergencia-nacional",
+      "category": "ia",
+      "badge": "FATO",
+      "title": "Bernie Sanders declara a IA uma emergência nacional e pede pausa nos modelos avançados",
+      "dek": "Senador diz que vai trabalhar por lei que suspenda a IA avançada e proíba a superinteligência.",
+      "image": "s_757b7357537d",
+      "body": "O senador americano Bernie Sanders, de Vermont, usou o plenário do Senado na quarta-feira para declarar a inteligência artificial uma emergência nacional. Segundo o TechCrunch, ele afirmou que o Congresso permite o desenvolvimento e a implantação de um produto que especialistas dizem poder, em tese, aniquilar a humanidade, sem as salvaguardas mais básicas. Sanders admitiu que o chamam de alarmista e contrário à inovação, e respondeu que prefere pecar pelo excesso de cautela.\n\nA fala se apoiou em vozes de dentro do setor. De acordo com o TechCrunch, o senador citou Yoshua Bengio e Geoffrey Hinton, dois cientistas creditados pela criação da tecnologia, que alertam para uma chance significativa de a IA eliminar ou prejudicar gravemente a espécie humana. Também mencionou pesquisadores que deixaram laboratórios de ponta por preocupação com o rumo da área, como os ex-DeepMind Jonathan Richard Schwarz e Alex Turner, e executivos em atividade, como Dario Amodei, da Anthropic, e Elon Musk, da SpaceXAI.\n\nO discurso ocorre em um momento de IA no centro de Washington. A reportagem lembra que o presidente da Nvidia, Jensen Huang, passou quase 12 horas depondo a comissões da Câmara na terça-feira e se apresenta ao Senado nesta quinta. Sanders citou ainda um dado local: os americanos votaram 47 medidas sobre data centers de IA em cédulas municipais neste ano, e só uma, favorável à instalação, foi aprovada.\n\nOutro ponto relevante é a postura das próprias empresas. Segundo o TechCrunch, na segunda-feira Amodei e os líderes da OpenAI Sam Altman e Greg Brockman disseram que o setor precisa desacelerar. Altman e Brockman escreveram em um texto no blog da OpenAI que preferem nunca construir a superinteligência a construí-la de um modo que entregue o controle do futuro a máquinas, e que todo laboratório de ponta deveria assumir esse compromisso.\n\nSanders disse que, nas próximas semanas, pretende trabalhar com colegas para aprovar uma lei que pause a IA avançada e proíba a superinteligência. O TechCrunch observa que não está claro como uma pausa seria implementada nem se ela seria eficaz numa tecnologia global: OpenAI, Anthropic, Google, Meta e Nvidia são americanas, mas a China também avança. A reportagem ressalva ainda que a reputação de Sanders como crítico das grandes empresas de tecnologia pode reduzir o peso político do alerta, e que confiar no cumprimento das promessas dos executivos é uma aposta incerta.\n\n**O que observar:** se o discurso vira projeto de lei com apoio de outros senadores, se os laboratórios transformam as declarações de segunda-feira em compromissos verificáveis e como a pressão de eleitores contra data centers pesa nas decisões locais. Uma lei que bloqueie a IA avançada nos Estados Unidos enfrentaria, de partida, o argumento da corrida com a China.",
+      "sources": [
+        "s_757b7357537d"
+      ],
+      "singleSource": true
+    },
+    {
+      "slug": "advogado-da-nvidia-contradiz-huang-no-congresso",
+      "category": "ia",
+      "badge": "FATO",
+      "title": "Diretor jurídico da Nvidia contradiz Jensen Huang antes de nova audiência no Senado",
+      "dek": "Deputado diz que o depoimento de Tim Teter divergiu do relato do presidente da empresa sobre chips desviados para a China.",
+      "image": "s_28c6317fa244",
+      "body": "O caso envolvendo a Nvidia ganhou um novo capítulo na quarta-feira. Segundo o Olhar Digital, o diretor jurídico da empresa, Tim Teter, deu respostas que contradisseram declarações do presidente-executivo Jensen Huang em depoimentos ao Congresso americano. Quem fez a avaliação foi Brian Mast, deputado que comanda o colegiado de Relações Exteriores da Casa, ao sair de uma sessão fechada com o advogado. Questionado por jornalistas se havia divergência, Mast respondeu que sim, e que as diferenças apareceram em vários momentos. Os detalhes do que Teter disse ainda não foram divulgados.\n\nPara entender o peso da afirmação, é preciso voltar ao dia anterior. De acordo com o TechCrunch, Huang depôs por quase 12 horas, a portas fechadas, a comissões da Câmara, respondendo sobre sua relação com Alice Huang, descrita como suposta espiã chinesa, sobre o desvio de chips de IA para a China e sobre sua recente volta ao cargo de presidente-executivo. O TechCrunch relata que ele reconheceu sob juramento que alguns chips foram desviados, embora em 2025 tivesse dito que não havia evidência de desvio, e que, pressionado a confirmar as falas antigas, se esquivou e apontou os procedimentos de conformidade da empresa.\n\nSegundo o comunicado da comissão citado pela reportagem, Huang respondeu repetidas vezes que não sabia ou não se lembrava. Teria dito não recordar quantos chips a Nvidia vendeu à Megaspeed, empresa de Singapura sob suspeita de ajudar a encaminhar semicondutores à China, se ela tinha subsidiárias, que verificações foram feitas ou quanto a Nvidia faturou com o negócio. Mast criticou o que chamou de cegueira deliberada, e o presidente da comissão especial sobre a China, John Moolenaar, chamou Huang de ingênuo e disse ter dificuldade de acreditar na alegada ignorância sobre a espionagem chinesa.\n\nAqui entra Teter. Segundo o Olhar Digital, no depoimento de terça Huang atribuiu ao diretor jurídico a responsabilidade por conformidade com os controles de exportação, análise de clientes e contato com órgãos do governo, e indicou que ele tinha informações sobre detalhes da relação com a Megaspeed. O TechCrunch já antecipava que Teter teria uma sessão difícil, dada a quantidade de perguntas que Huang teria passado a ele. Resultado: o advogado agora aparece em rota de colisão com o chefe, na versão do deputado.\n\nConvém separar o que é fato do que é alegação. Que houve audiências, que Huang reconheceu relatos de desvio e que Mast afirma haver contradições estão nas reportagens. Que a Nvidia tenha violado regras de exportação não foi estabelecido: o Congresso tenta justamente esclarecer como os chips chegaram à China e se a empresa tomou medidas suficientes. A investigação também alcança o Departamento de Comércio, responsável por fiscalizar as restrições.\n\n**O que observar:** o depoimento público de Huang ao Comitê Bancário do Senado nesta quinta, a divulgação das transcrições e a eventual reação do mercado e da Casa Branca.",
+      "sources": [
+        "s_4a63f59829e4",
+        "s_28c6317fa244"
+      ]
+    },
+    {
+      "slug": "ormuz-segue-tensionado-sem-perspectiva-de-acordo",
+      "category": "geopolitica",
+      "badge": "FATO",
+      "title": "Ormuz segue sob tensão, e Trump diz não buscar acordo com o Irã",
+      "dek": "Navios ancorados, bloqueio naval americano e ameaças a data centers marcam o impasse, nove meses depois do início da guerra.",
+      "image": "s_801f406557ef",
+      "body": "Mais de nove meses depois do início da guerra entre Estados Unidos e Irã, o Estreito de Ormuz continua no centro do impasse. De acordo com reportagem da CNN, relatada pela Revista Oeste, uma equipe da emissora registrou na quarta-feira navios cargueiros e petroleiros ancorados perto da costa iraniana e a rotina de Bandar Abbas, cidade do Golfo Pérsico. Teerã afirma controlar a passagem, enquanto Washington sustenta que mantém a rota aberta, apesar do bloqueio naval aos portos iranianos.\n\nO estreito é uma das principais saídas do petróleo do Oriente Médio, e uma interrupção prolongada ameaça diretamente o abastecimento e os preços de energia no mundo. A Oeste observa que o risco de novos ataques segue elevado e que não há perspectiva imediata de acordo diplomático. O bloqueio marítimo americano e a disputa pelo controle da navegação são apontados como os principais obstáculos para a negociação.\n\nO tom endureceu nos dois lados. Segundo a Oeste, autoridades militares iranianas ameaçaram atacar data centers e outras infraestruturas estratégicas de empresas americanas se os Estados Unidos retomarem os bombardeios, e avisaram que poderiam atingir instalações de energia de outros países da região caso as suas próprias sejam alvo. Do lado americano, o presidente Donald Trump disse que o país não tem mais interesse em buscar um acordo com o governo iraniano, embora defenda um encerramento duradouro do conflito. O site evangélico Harbingers Daily cita a mesma declaração de Trump, de que não procuram um acordo em nenhuma hipótese, e acrescenta que o presidente quer ver quem surgirá como líder em Israel antes de decidir pelos próximos passos.\n\nO efeito econômico alcança regiões distantes do conflito. Em análise publicada na Foreign Policy, o impacto da guerra, iniciada em fevereiro pelos Estados Unidos e Israel, elevou o custo de frete, alimentos e combustíveis na América Latina e enfraquece governos de direita alinhados a Trump, que chegaram ao poder prometendo estabilidade econômica. A revista argumenta que, ao fragilizar as economias dos aliados, Washington torna mais provável que eleitores se voltem contra os governos no poder, repetindo um ciclo antigo de rejeição a incumbentes na região. Cita ainda a eleição brasileira de outubro como uma surpresa que já havia abalado esse alinhamento. Trata-se de uma interpretação do autor, não de um fato medido.\n\nHá ainda uma frente política em Washington. Segundo o Harbingers Daily, a nova maioria democrata no Congresso, que toma posse no próximo mês, quer cortar o financiamento da operação militar contra o Irã. A fonte tem viés editorial declarado, e a afirmação merece confirmação em veículos de referência.\n\n**O que observar:** a evolução do bloqueio e da navegação em Ormuz, qualquer movimento iraniano contra infraestrutura de empresas americanas e a disputa orçamentária em janeiro. Quanto mais o impasse durar sem canal diplomático, maior a chance de a conta aparecer em combustíveis e alimentos, inclusive no Brasil.",
+      "sources": [
+        "s_801f406557ef",
+        "s_5b23d77c422a",
+        "s_1a6e195872af"
+      ]
+    },
+    {
+      "slug": "pl-dos-mercados-digitais-novo-parecer-limita-fiscalizacao",
+      "category": "brasil",
+      "badge": "FATO",
+      "title": "Novo parecer do PL dos mercados digitais endurece critérios para enquadrar big techs",
+      "dek": "Relator amplia de quatro para seis os requisitos cumulativos, e interoperabilidade poderá ser cobrada. Votação pode ocorrer ainda nesta semana.",
+      "image": "s_dd2a82bbb5e4",
+      "body": "Uma nova versão do Projeto de Lei 4675/2025, o PL dos Mercados Digitais, foi apresentada na quarta-feira pelo relator na Câmara, deputado Aliel Machado (PV-PR). Segundo a Agência Brasil, o texto pode ser votado ainda nesta semana, como prometeu o presidente da Casa, Hugo Motta (Republicanos-PR). A proposta foi enviada pelo governo federal no ano passado e busca atualizar a defesa da concorrência diante da concentração de poder econômico das grandes plataformas.\n\nA mudança mais importante, de acordo com a Agência Brasil, está nos critérios para que uma empresa seja enquadrada como agente econômico de relevância sistêmica nos mercados digitais, o que a sujeitaria a obrigações especiais definidas pelo Conselho Administrativo de Defesa Econômica, o Cade. Antes, bastava cumprir quatro de seis critérios qualitativos. Agora é preciso cumprir os seis ao mesmo tempo, o que reduz o alcance potencial da lei. Há ainda uma condição adicional: antes da análise desses critérios, o texto exige que o grupo atue como controlador de acesso ou de funcionamento de um ecossistema digital formado por vários produtos, serviços ou ativos complementares.\n\nO critério de faturamento foi mantido. Para ficar sujeito à fiscalização, o grupo econômico precisa registrar receita bruta anual global superior a 50 bilhões de reais ou receita bruta anual no Brasil superior a 5 bilhões. A reportagem esclarece que atender aos critérios financeiros e qualitativos não implica designação automática, nem aplicação imediata de obrigações: as medidas dependerão de processos específicos, com participação das empresas e análise dos riscos à concorrência.\n\nOutra alteração relevante trata da interoperabilidade, a possibilidade de serviços e plataformas diferentes se comunicarem, permitindo que um serviço de terceiros se conecte a uma plataforma dominante ou que usuários de serviços distintos interajam. Hoje, por exemplo, um usuário de um aplicativo de mensagens não consegue conversar com o de outro. No parecer anterior, esse ponto aparecia como obrigação necessariamente gratuita. Na versão nova, poderá ser onerosa, e as empresas enquadradas pelo Cade poderão cobrar pela integração com seus sistemas.\n\nUm dos pilares do projeto foi mantido: a criação, dentro do Cade, de uma Superintendência de Mercados Digitais, que poderá abrir processos de designação de agentes de relevância sistêmica e determinar eventuais obrigações. A Agência Brasil lembra que o Cade é uma autarquia federal com autonomia administrativa e decisória, vinculada ao Ministério da Justiça e Segurança Pública, responsável por prevenir e combater práticas que prejudiquem a livre concorrência.\n\nO contexto de fiscalização das plataformas no país não é só legislativo: a BBC News Brasil informou que o Google foi multado em 2 milhões de reais por canais com falsos médicos gerados por IA, expostos pela própria reportagem. A Agência Brasil descreve o novo texto como menos abrangente que o anterior, mas não registra a reação das empresas de tecnologia nem a do governo ao novo parecer. Essas reações serão decisivas para saber se a Câmara aprova a versão ainda nesta semana.\n\n**O que observar:** o resultado da votação em plenário, a posição do governo, que enviou o texto original, e o debate no Senado, que ainda precisará analisar o projeto caso a Câmara o aprove. A discussão sobre quem pode ser enquadrado e quanto custará a interoperabilidade deve concentrar o embate.",
+      "sources": [
+        "s_1847ad8cda3c",
+        "s_dd2a82bbb5e4"
+      ]
+    },
+    {
+      "slug": "amapa-decreta-emergencia-em-todos-os-municipios-por-fogo-e-seca",
+      "category": "brasil",
+      "badge": "FATO",
+      "title": "Amapá tem os 16 municípios em emergência, com focos de fogo mais de 300% acima de 2025",
+      "dek": "Estiagem sob influência do El Niño alimenta incêndios no Vale do Jari; governo federal já aprovou dezenas de planos de ação.",
+      "image": "s_d8d306013a22",
+      "body": "Todos os 16 municípios do Amapá decretaram situação de emergência por causa da estiagem e dos incêndios que atingem a Amazônia sob influência do El Niño, segundo a Agência Brasil. Os dados do Painel do Fogo da Secretaria de Meio Ambiente do estado mostram 3.252 focos de fogo ativo do início do ano até 1º de dezembro de 2026, contra 765 no mesmo período de 2025, alta de 325,1%.\n\nO fogo castiga principalmente Laranjal do Jari, Vitória do Jari, Mazagão e Oiapoque. De acordo com o governo federal, foram aprovados 18 planos de ação de emergência no Amapá, que somam 19,12 milhões de reais e financiam logística, aluguel de veículos, combustível, locação de aeronaves, ferramentas e kits de equipamento de proteção para brigadistas. O governo estadual diz manter uma força-tarefa nos 16 municípios, com prevenção, monitoramento, fiscalização e combate direto ao fogo, e que as operações no Vale do Jari foram reforçadas em razão de incêndios ativos na zona rural.\n\nA região tem vegetação de transição entre Cerrado e floresta. Segundo a agência, as altas temperaturas e os ventos fortes favorecem a propagação, e o fogo avança do Cerrado para trechos de mata mais densa. Foram encontrados animais silvestres mortos e feridos, como preguiças, cutias, aves e répteis. Recentemente o fogo chegou perto da divisa com o Pará, no entorno da Reserva de Desenvolvimento Sustentável do Rio Iratapuru, abrigo de árvores centenárias gigantes, entre elas angelins que podem chegar a 80 metros de altura.\n\nUm vídeo de uma árvore gigante em chamas circulou nas redes e levou à dúvida sobre se o setor protegido estava atingido. O governo do Amapá informou que a área dos angelins fica a 147 quilômetros dos focos ativos identificados no Vale do Jari. Um levantamento cartográfico da Secretaria de Meio Ambiente localizou a árvore do vídeo, e a gestora da unidade, Maíria Lopes, afirmou que o exemplar está fora dos limites da reserva e não deve ser confundido com os angelins protegidos.\n\nO quadro é regional. Os incêndios afetam de modo mais intenso Amazonas e Pará, e o Ministério da Integração e do Desenvolvimento Regional diz ter aprovado 65,16 milhões de reais em assistência humanitária para o combate ao fogo nos três estados, com 86 planos de trabalho. Foram feitos 145 reconhecimentos federais de emergência por incêndios florestais: 103 no Pará, 38 no Amazonas e quatro no Amapá. O Amazonas recebeu 37,5 milhões de reais para 37 planos.\n\nA Folha de S.Paulo informa que o Lago Grande, um dos maiores da Amazônia central, no oeste do Pará, encolheu 70% e pode chegar a apenas 16% de lâmina de água até o dia 21, segundo projeção de um projeto de monitoramento, e que pescadores têm resgatado pirarucus. Só o resumo da reportagem estava disponível para esta edição.\n\n**O que observar:** a evolução dos focos nas próximas semanas, a chegada de chuvas e a confirmação, pelo governo, de que o fogo não alcançou a área dos angelins. Em 2025 foram 765 focos no mesmo período, o que mostra o tamanho da distância para este ano.",
+      "sources": [
+        "s_4ed78af46203",
+        "s_d8d306013a22"
+      ]
+    },
+    {
+      "slug": "ataques-russos-matam-ao-menos-24-na-ucrania",
+      "category": "mundo",
+      "badge": "FATO",
+      "title": "Ataques russos contra 14 regiões da Ucrânia deixam ao menos 24 mortos",
+      "dek": "Kiev concentra dez mortes; Ópera Nacional e embaixada alemã foram danificadas.",
+      "image": "s_83044a7df0a6",
+      "body": "O balanço de quarta-feira é de no mínimo 24 mortos e mais de 90 feridos em ofensiva russa que alcançou 14 regiões da Ucrânia, segundo números do ministro do Interior ucraniano, Ivan Vyhivskyi, divulgados pela agência estatal Ukrinform e reproduzidos pela Revista Oeste. A capital, Kiev, concentrou o maior número de vítimas fatais, com dez mortes. Em Kharkiv, seis pessoas morreram após um ataque à principal estação rodoviária. Em Zaporizhzhia, uma bomba aérea atingiu um prédio residencial e deixou crianças entre os feridos.\n\nSegundo o ministério, os bombardeios atingiram ruas movimentadas, cruzamentos e áreas de circulação de pedestres, danificaram cerca de 40 edifícios residenciais, uma biblioteca e uma instituição de ensino, além da Ópera Nacional da Ucrânia. A embaixada da Alemanha em Kiev também sofreu danos, mas não houve feridos no local. A Oeste cita imagens de câmera de painel de carro obtidas pela Reuters que mostram o instante em que um projétil russo explode diante da embaixada alemã, incendiando veículos. A BBC divulgou ainda um vídeo de um ataque de drone perto da Ópera de Kiev e descreve o dia como uma onda de ataques mortais que causou caos na capital; o texto da BBC não estava acessível para esta edição, e a descrição vem apenas do resumo.\n\nCerca de mil profissionais, entre socorristas, policiais e integrantes da Guarda Nacional, participaram das operações de resgate. Na região de Kiev, 73 pessoas foram retiradas de um prédio residencial atingido. Em Chernihiv, os ataques cortaram a energia elétrica de toda a cidade, comprometendo os sistemas de aquecimento que dependem de eletricidade, com a população exposta a temperaturas de até 6 graus negativos.\n\nDo lado russo, o Ministério da Defesa afirmou ter interceptado e destruído mais de 800 drones ucranianos em uma ofensiva noturna. A agência estatal Tass, citada pela Oeste, diz que destroços danificaram duas embarcações no porto de Azov e provocaram um incêndio em uma creche na região de Tambov, e as autoridades russas relataram um civil ferido. Os números dos dois lados vêm de fontes oficiais interessadas e não puderam ser verificados de forma independente nas reportagens lidas.\n\nO episódio ocorre no mesmo dia em que ministros das Relações Exteriores da Otan se reuniram em Bruxelas. Segundo a Foreign Policy, o encontro discutiu como dissuadir a guerra híbrida russa contra aliados europeus da Ucrânia, citando incursões de drones, sabotagens atribuídas a serviços russos e mísseis russos que caíram na Polônia no fim de novembro. Moscou nega envolvimento nessas ações. A aliança segue dividida sobre como conter as táticas de zona cinzenta, e a pauta incluiu uma proposta ucraniana, apoiada pela Polônia, de permitir que a Otan atue sobre o território ucraniano se mísseis ou drones forem lançados contra países da aliança.\n\n**O que observar:** a resposta da Alemanha ao dano à sua embaixada, o balanço final de mortos e a situação energética em cidades como Chernihiv, onde o inverno agrava o impacto dos ataques à infraestrutura.",
+      "sources": [
+        "s_83044a7df0a6",
+        "s_7dac2d359bf9",
+        "s_3a7eaea4b36f"
+      ]
+    },
+    {
+      "slug": "superinteligencia-sanders-e-a-velha-ideia-da-singularidade",
+      "category": "teorias",
+      "badge": "TEORIA",
+      "title": "Superinteligência no plenário: o alerta de Sanders e a ideia antiga da singularidade",
+      "dek": "A tese de que máquinas podem superar quem as criou é anterior ao ChatGPT. Veja de onde ela vem e o que os céticos dizem.",
+      "image": "s_757b7357537d",
+      "anchor": "s_757b7357537d",
+      "attribution": "Defensores da hipótese da singularidade tecnológica e pesquisadores como Yoshua Bengio e Geoffrey Hinton, citados por Bernie Sanders",
+      "body": "O fato que abre esta coluna é de quarta-feira. Segundo o TechCrunch, o senador americano Bernie Sanders declarou a IA uma emergência nacional e anunciou que vai buscar uma lei que pause a IA avançada e proíba a superinteligência. Para sustentar o alerta, ele recorreu a Yoshua Bengio e Geoffrey Hinton, cientistas que, segundo o senador, afirmam haver chance significativa de a tecnologia eliminar ou prejudicar gravemente a humanidade. A pergunta que cabe aqui é histórica: esse medo é novo?\n\nNão é. O verbete de referência sobre a singularidade tecnológica, que consta do catálogo desta coluna, descreve a hipótese de que o progresso da inteligência artificial chegue a um ponto em que máquinas passem a se aperfeiçoar sozinhas, em ritmo que fugiria à compreensão e ao controle humanos. Na leitura de seus defensores, depois desse ponto o futuro deixaria de ser decidido por pessoas. A ideia circula há décadas em debates acadêmicos e na ficção científica, muito antes de os modelos de linguagem existirem.\n\nO que mudou foi o emissor. Os defensores da tese, hoje, incluem pesquisadores que ajudaram a construir a área e executivos que a vendem. Na reportagem do TechCrunch, Sanders cita ainda Dario Amodei, da Anthropic, e Elon Musk, e lembra que, na segunda-feira, Sam Altman e Greg Brockman, da OpenAI, escreveram que preferem nunca construir a superinteligência a construí-la de um modo que entregue o controle do futuro. O vocabulário, que no passado ficava restrito a profetas tecnológicos, hoje aparece em textos corporativos.\n\nOs defensores da tese costumam fazer a ligação em três passos, segundo a literatura sobre o tema. Primeiro, o desempenho das máquinas cresceria de forma exponencial. Segundo, uma IA capaz de projetar IA melhor aceleraria o próprio avanço. Terceiro, a velocidade impediria que a regulação e a supervisão acompanhassem. Daí o apelo de Sanders por pausa: se o salto for rápido e irreversível, a única janela de ação seria antes dele.\n\nHá também um componente que lembra as profecias de fim de mundo: o alarme vem acompanhado de data incerta e de grande consequência. Isso não torna a tese falsa, mas ajuda a explicar por que ela atrai tanto interesse e por que é fácil confundi-la com conspiração. A coluna registra o debate sem endossá-lo.\n\nVale lembrar ainda que parte do debate público sobre IA se mistura a teorias conspiratórias, como a de uma elite secreta que estaria controlando a tecnologia. O catálogo desta coluna trata a teoria da conspiração como a explicação de eventos por planos secretos de grupos poderosos, em geral sem prova verificável. As preocupações de Sanders, ao contrário, apoiam-se em declarações públicas e assinadas.\n\nEm resumo: a pergunta se isso já tinha sido previsto tem resposta afirmativa quanto à ideia geral, a de máquinas que superam seus criadores, mas não quanto a datas, mecanismos ou probabilidades, que seguem em disputa.",
+      "counterpoint": {
+        "body": "O TechCrunch observa que Sanders tem reputação de opositor das grandes empresas de tecnologia, o que pode reduzir o peso político do alerta, e que não está claro como uma pausa seria implementada nem se funcionaria numa tecnologia global, já que a China também avança. O verbete sobre ceticismo científico do catálogo lembra que afirmações extraordinárias exigem evidências à altura, e as reportagens lidas não trazem medição de risco, apenas declarações de especialistas. Ou seja: o alerta é real e vem de gente qualificada, mas a probabilidade de um desfecho extremo não foi demonstrada.",
+        "sources": [
+          "s_757b7357537d",
+          "b_ref-ceticismo"
+        ]
+      },
+      "sources": [
+        "s_757b7357537d",
+        "b_ref-singularidade"
+      ]
+    },
+    {
+      "slug": "haarp-e-o-clima-teoria-reaparece-com-chuvas-e-el-nino",
+      "category": "teorias",
+      "badge": "TEORIA",
+      "title": "HAARP e o clima: a teoria que volta a cada tragédia e o recorde do El Niño",
+      "dek": "Enquanto a ONU diz que o El Niño de 2026 é o mais forte desde 1950, uma imagem viral culpa antenas no Alasca pelas chuvas no Sul do Brasil.",
+      "image": "s_b94face4dd36",
+      "anchor": "s_0e6c4eafa413",
+      "attribution": "Autores de publicações virais nas redes sociais e defensores da ideia de que o programa HAARP manipula o clima",
+      "body": "A notícia de partida vem da BBC: o El Niño deste ano é o mais forte desde que os registros começaram, em 1950, segundo a agência de clima da ONU, e empurra as temperaturas globais para níveis recordes. Só o resumo da reportagem estava disponível para esta edição. Os efeitos aparecem em outras partes do noticiário: a Agência Brasil relata que a estiagem e os incêndios sob influência do fenômeno levaram os 16 municípios do Amapá a decretar emergência.\n\nEm momentos assim, aparecem explicações alternativas. Segundo a checagem da Lupa, circula nas redes uma imagem que sustenta que antenas do Programa de Pesquisa em Aurora Ativa de Alta Frequência, o Haarp, teriam emitido ondas dirigidas ao Sul do Brasil, com impacto direto e severo sobre o Rio Grande do Sul. A própria publicação admite que a imagem é uma mera ilustração feita por inteligência artificial. Os autores sustentam, em essência, que o programa seria capaz de provocar chuva, frio e tempestades sob encomenda.\n\nDe onde vem essa ideia? Segundo a Lupa, o Haarp, iniciado em 1995 e hoje sob responsabilidade do Instituto Geofísico da Universidade do Alasca desde 2015, é um complexo de antenas de pesquisa sobre a ionosfera. A confusão nasce do nome e do mistério em torno de instalações militares e científicas, e se renova a cada desastre. A checagem lembra que, em 2024, o programa foi falsamente responsabilizado pelas enchentes do Rio Grande do Sul, e que neste ano posts afirmaram que os Estados Unidos teriam usado o aparelho para causar seca no Irã, o que também foi desmentido.\n\nO raciocínio dos defensores costuma seguir um padrão: um evento extremo ocorre, um sistema tecnológico pouco conhecido existe, e a coincidência vira causa. É a lógica de muitas teorias de conspiração, que o catálogo desta coluna descreve como a atribuição de eventos a planos secretos de grupos poderosos. Há ainda o apelo emocional de ter um culpado identificável, algo que um fenômeno natural, como um aquecimento das águas do Pacífico, não oferece.\n\nNada disso quer dizer que a experiência humana de um clima mais violento seja ilusória. As chuvas e as secas são reais, os incêndios são reais, e o El Niño recorde é medido por instituições internacionais. A discussão é sobre a causa. O que a teoria faz é trocar uma explicação difícil, que envolve oceanos e circulação atmosférica, por uma simples, com autoria.\n\nA coluna registra a tese como um capítulo da cultura de internet sobre o clima, e não como hipótese plausível. O interesse está em entender por que ela se espalha: cada tragédia abre um vazio de explicação, e o boato o preenche mais depressa que a ciência.",
+      "counterpoint": {
+        "body": "A Lupa classificou a alegação como falsa. Segundo o Instituto Geofísico da Universidade do Alasca, citado na checagem, o Haarp é basicamente um grande transmissor de rádio, e suas ondas não são absorvidas pelas camadas da atmosfera responsáveis pelo clima, a troposfera e a estratosfera, de modo que não interagem de forma significativa com elas. A checagem acrescenta que um relatório do Instituto Nacional de Meteorologia indicou que as chuvas no Sul em novembro de 2026 podem ter sido intensificadas pelo El Niño. A explicação meteorológica, portanto, está documentada, ao contrário da conspirativa.",
+        "sources": [
+          "s_b94face4dd36",
+          "s_0e6c4eafa413"
+        ]
+      },
+      "sources": [
+        "s_b94face4dd36",
+        "s_0e6c4eafa413",
+        "s_4ed78af46203"
+      ]
+    },
+    {
+      "slug": "siria-e-damasco-na-leitura-profetica-de-isaias-17",
+      "category": "escatologia",
+      "badge": "ESCATOLOGIA",
+      "title": "Trump autoriza ajuda militar à Síria, e leitores de profecia olham para Damasco",
+      "dek": "A decisão reabre uma leitura tradicional de textos bíblicos sobre a cidade, popular em círculos proféticos evangélicos.",
+      "image": "s_bf811b8e7002",
+      "anchor": "s_bf811b8e7002",
+      "attribution": "Intérpretes proféticos evangélicos e autores de sites escatológicos como Rapture Ready e Harbingers Daily",
+      "body": "O fato é o seguinte. Segundo a Revista Oeste, o presidente Donald Trump autorizou a Síria a receber assistência militar, equipamentos e serviços de defesa dos Estados Unidos, em decisão publicada na quarta-feira e assinada em 20 de novembro. A base legal é a lei americana de assistência ao exterior, de 1961, combinada com a legislação sobre exportação de armas, e a medida abre caminho para retomar a cooperação, sem determinar envio imediato de armas ou recursos. Trump pediu ao secretário de Estado, Marco Rubio, que encaminhe o texto ao Congresso. É mais uma etapa da aproximação com o presidente sírio, Ahmed al-Sharaa, que chegou ao poder após a queda de Bashar al-Assad no fim de 2024. Em agosto, a Síria saiu da lista de patrocinadores do terrorismo, em vigor desde 1979.\n\nPor que isso interessa a quem lê profecia? Porque a Síria, e sobretudo Damasco, ocupa um lugar recorrente na imaginação escatológica. O catálogo desta coluna define escatologia como o ramo da teologia que trata do destino final do mundo e da humanidade. Em algumas leituras evangélicas, textos do profeta Isaías sobre a destruição de Damasco são lidos como acontecimentos futuros, não passados. Na leitura de seus defensores, cada mudança política na região seria um sinal de aproximação do cumprimento.\n\nEsse tipo de leitura aparece com frequência na imprensa do gênero. O Rapture Ready, site dedicado ao arrebatamento, publica diariamente links de notícias sobre o Oriente Médio e sobre fome, crise de combustíveis, Super El Niño e guerra, que chama de quádrupla ameaça. O Harbingers Daily, por sua vez, escreveu nesta semana que o ano de 2026 foi agitado e que os acontecimentos em curso preparam desdobramentos maiores em 2027, tratando o conflito com o Irã como parte de uma luta contra o mal. Nenhum desses textos afirma, nos trechos lidos, que a decisão sobre a Síria cumpre uma profecia específica; a ligação é uma construção desta coluna a partir do tema recorrente de Damasco.\n\nComo os defensores fazem a ligação? O raciocínio é cumulativo: quedas de regimes, guerras vizinhas e realinhamentos entre Washington e Damasco seriam peças de um quebra-cabeça. A autorização de ajuda militar, vista assim, mostraria um país que volta ao centro da política internacional. Essa lógica é a mesma que, em outros momentos, associou Ormuz, o conflito com o Irã ou mesmo a crise climática a passagens de livros sagrados.\n\nÉ preciso separar fé de verificação. Quem lê esses textos como profecia o faz por convicção religiosa, e isso merece respeito. Mas a história mostra que sinais atribuídos ao fim dos tempos foram identificados em muitas épocas, e a cada vez a ligação com eventos concretos foi reinterpretada depois.\n\nEm resumo, a notícia é de diplomacia e defesa: uma autorização formal, sujeita ao Congresso, de um país que vinha de décadas de sanções. O significado escatológico é uma camada interpretativa, dependente da tradição de quem lê.",
+      "counterpoint": {
+        "body": "A reportagem da Oeste descreve a decisão como burocrática e de segurança: uma autorização legal, sem envio imediato de armas, parte de um processo de normalização que inclui a saída da Síria da lista de patrocinadores do terrorismo e a mudança, em outubro, das regras de exportação de equipamento militar. Nada no texto menciona profecia. As fontes proféticas lidas descrevem a conjuntura em termos amplos, sem demonstrar uma relação causal. O verbete de escatologia do catálogo ressalta que se trata de um campo teológico baseado em interpretação de textos, e não de previsão verificável.",
+        "sources": [
+          "s_bf811b8e7002",
+          "b_ref-escatologia"
+        ]
+      },
+      "sources": [
+        "s_bf811b8e7002",
+        "s_b0da7eb96988",
+        "s_1a6e195872af",
+        "b_ref-escatologia"
+      ]
+    },
+    {
+      "slug": "guerra-na-ucrania-e-as-listas-de-previsoes-de-nostradamus",
+      "category": "profecias",
+      "badge": "PROFECIA",
+      "title": "Ataques em Kiev e as previsões atribuídas a Nostradamus sobre uma grande guerra",
+      "dek": "A cada escalada na Europa, listas de quadras reaparecem. O que dizem os defensores e por que os historiadores desconfiam.",
+      "image": "s_83044a7df0a6",
+      "anchor": "s_83044a7df0a6",
+      "attribution": "Intérpretes e divulgadores de Nostradamus que associam suas quadras a guerras modernas",
+      "body": "A notícia de partida é a onda de ataques russos de quarta-feira. Segundo a Revista Oeste, o balanço é de no mínimo 24 mortos e mais de 90 feridos em 14 regiões da Ucrânia, com dez mortes em Kiev e danos à Ópera Nacional e à embaixada alemã. No mesmo dia, de acordo com a Foreign Policy, a Otan discutiu em Bruxelas como responder à guerra híbrida russa, com drones, sabotagens e mísseis caídos na Polônia. A pergunta que esta coluna faz é: alguém já tinha previsto isso?\n\nEntre os nomes mais citados em momentos assim está o de Nostradamus. O catálogo da coluna descreve Michel de Nostredame como um astrólogo, médico e vidente francês, conhecido por Les Prophéties, uma coleção de 942 quadras poéticas que supostamente preveriam eventos futuros, publicada pela primeira vez em 1555 e raramente fora de circulação desde sua morte. Segundo os divulgadores modernos, passagens sobre exércitos vindos do leste, cidades em chamas e uma guerra de proporções mundiais seriam referências a conflitos atuais.\n\nNa leitura de seus defensores, a ligação é feita por correspondência de símbolos. Uma quadra que cita invasões ou incêndios passa a ser aplicada à guerra do momento, e a lista de aplicações cresce a cada crise. O mesmo procedimento já foi usado para a Revolução Francesa, as guerras mundiais e os atentados de 2001, sempre depois dos fatos. Um segundo caminho é o da Profecia dos Papas, ou de São Malaquias, que o catálogo descreve como uma série de 113 frases curtas e enigmáticas em latim, cada uma supostamente referente a um futuro papa, a partir de Celestino II. Seus entusiastas costumam usá-la para falar de crise e fim de ciclo.\n\nO ponto em comum entre as duas tradições é a vagueza. O texto de Nostradamus é poético, escrito em francês arcaico e misturado a latim e outras línguas, e quase nunca traz datas ou nomes claros. Isso permite leituras variadas, e cada geração encontra nele a sua guerra. Os defensores respondem que justamente essa forma cifrada seria uma proteção contra a perseguição na época.\n\nDo ponto de vista humano, o interesse é compreensível. Ao ver notícias de mortos em ruas movimentadas de uma capital europeia, o leitor procura sentido, e a profecia oferece a ideia de que há um roteiro. Respeito a essa busca não exige endosso: um roteiro que só se enxerga depois dos fatos não prevê, interpreta.\n\nA coluna, por isso, registra as ligações como parte da cultura em torno de Nostradamus, sem afirmar que elas se confirmem. A guerra na Ucrânia tem causas, atores e documentação concretos, que as reportagens descrevem, e nenhuma delas depende de quadra alguma.",
+      "counterpoint": {
+        "body": "As reportagens sobre os ataques e sobre a reunião da Otan descrevem fatos, autores e números, sem relação com qualquer profecia. O catálogo registra que a obra de Nostradamus é composta de quadras poéticas, e a Profecia dos Papas é uma série de frases curtas e crípticas, formatos que favorecem interpretação após o fato. Não há, nas fontes lidas, uma previsão anterior específica sobre os ataques de quarta-feira, com data, lugar e causa, que tenha sido verificada antes de ocorrer. A explicação mais simples é que a guerra segue uma lógica militar e política observável.",
+        "sources": [
+          "s_83044a7df0a6",
+          "s_3a7eaea4b36f",
+          "b_ref-nostradamus"
+        ]
+      },
+      "sources": [
+        "s_83044a7df0a6",
+        "s_3a7eaea4b36f",
+        "b_ref-nostradamus",
+        "b_ref-profecia-papas"
+      ]
+    }
+  ],
+  "updates": [
+    {
+      "watch": "openai",
+      "title": "Dots, o agente da OpenAI, chega ao ChatGPT Plus e à Europa",
+      "body": "O agente de tarefas, antes restrito a planos mais caros, passa a valer para assinantes de 20 dólares por mês, inclusive no Espaço Econômico Europeu, no Reino Unido e na Suíça. Ganhou tela de atividade, acesso a senhas e carteira nos Estados Unidos.",
+      "sources": [
+        "s_472e764eb88a",
+        "s_073df83ef782"
+      ]
+    },
+    {
+      "watch": "anthropic",
+      "title": "Claude poderá rodar dentro dos data centers de clientes da AWS",
+      "body": "A Amazon e a Anthropic anunciaram na re:Invent que empresas poderão usar o Claude em infraestrutura própria, pelos serviços AI Factories e Bedrock. Também chega o Claude Managed Agents para o Bedrock, com isolamento que impede AWS e Anthropic de acessar dados do cliente.",
+      "sources": [
+        "s_b8d920698c57"
+      ]
+    },
+    {
+      "watch": "claude-code",
+      "title": "Claude Code 2.1.335 permite adicionar servidor MCP remoto pelo terminal",
+      "body": "A versão traz o comando claude mcp add com a opção web, que cadastra um servidor remoto como conector do claude.ai em planos pagos. Também chegam autocompletar por Tab para comandos como model e effort e a opção de clicar em caminhos de arquivo para visualizá-los.",
+      "sources": [
+        "s_708d098abfcc"
+      ]
+    }
+  ],
+  "pill": {
+    "title": "A Casa dos Sete Erros, o casarão de Petrópolis cujos lados nunca combinam",
+    "body": "Em Petrópolis, no estado do Rio de Janeiro, existe uma casa famosa por uma brincadeira que parece de revista de passatempo. Oficialmente chamada Casa da Ipiranga, também conhecida como Mansão de Tavares Guerra, ela ganhou o apelido de Casa dos Sete Erros porque os lados esquerdo e direito da fachada têm pequenas diferenças nos telhados e nas janelas, como se fossem duas imagens quase iguais em um jogo de achar defeitos.\n\nA construção foi erguida em 1884 como residência da família do financista José Tavares Guerra, que também idealizou o projeto. A obra ficou a cargo do engenheiro alemão Karl Spangenberg e usou mão de obra de imigrantes alemães no lugar de trabalhadores escravizados, porque José era abolicionista. Um detalhe que costuma passar despercebido: foi a primeira residência de Petrópolis a empregar luz elétrica, em 1896.\n\nPor dentro, a casa guarda muita coisa. Cerca de duzentos painéis foram pintados ao longo de dez anos pelo pintor austríaco Carl Schäffer. O lustre, da fundição francesa Barbedienne, é o mesmo modelo usado no Palácio de Versalhes, em bronze banhado a ouro. Na antiga sala de música, as pinturas do teto lembram viagens de Tavares Guerra aos Alpes Suíços, à África, a Bagdá, ao Egito, à Índia e à Palestina, e as paredes são revestidas de papel de ouro. A sala de jantar, toda em jacarandá, serviu para concertos e foi descrita pelo compositor maranhense César Nascimento como um grande violão.\n\nOutras curiosidades estão nos pormenores. A antiga cocheira foi transformada em bistrô e conserva as divisórias do estábulo e até os cochos com alfafa. Em alguns quartos do segundo andar, há espelhos nas portas e, na parte de baixo das maçanetas, colocados no século XIX para proteger a pintura e a madeira de mãos sujas, inclusive de crianças. O jardim tem projeto do paisagista e botânico francês Auguste François Marie Glaziou, o mesmo dos jardins da Quinta da Boa Vista, e é o único do Brasil que ainda conserva o traçado original do autor.\n\nA casa recebeu visitas turísticas desde 2006, fechou pela primeira vez em 2019 por causa de reformas, reabriu em 2020 e assim ficou até 2026, quando as visitações foram encerradas. Desde então está fechada e em estado de abandono. É um contraste curioso: um imóvel que ficou conhecido por pequenos desencontros de simetria hoje enfrenta um problema bem maior, o de se manter de pé e aberto ao público.\n\nO leitor que guardar uma lição leva isto: o apelido veio de diferenças mínimas, mas o valor da casa está no conjunto, de pioneirismo técnico, arte e paisagismo, que a cidade corre o risco de perder.",
+    "wikipediaId": "s_2fe09121cb2e",
+    "sourceUrl": "https://pt.wikipedia.org/wiki/Casa_dos_Sete_Erros",
+    "license": "CC BY-SA 4.0",
+    "adapted": true
+  }
+}
